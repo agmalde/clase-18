@@ -1,3 +1,7 @@
+import sys
 from datetime import date
 
-print("¡Hola, bienvenidos a la clase 18! Hoy es", date.today().strftime("%d/%m/%Y"))
+nombre = " ".join(sys.argv[1:]).strip()
+saludo = f"¡Hola, {nombre}, bienvenido a la clase 18!" if nombre else "¡Hola, bienvenidos a la clase 18!"
+
+print(saludo, "Hoy es", date.today().strftime("%d/%m/%Y"))
